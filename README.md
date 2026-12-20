@@ -82,12 +82,12 @@ SELECT categoria, herramientas FROM habilidades ORDER BY uso DESC;
 SELECT * FROM proyectos ORDER BY relevancia DESC LIMIT 4;
 ```
 
-| | Proyecto | Lo que aprendí | Stack |
+| Proyecto | Lo que aprendí | Stack |
 |:-:|:--|:--|:--|
-| 🌿 | [**natural-center-botica-web**](https://github.com/josuedacota/natural-center-botica-web) | Diseñar una base de datos real y descontar inventario en **una sola transacción** para no vender lo que no hay. Proyecto en equipo de 5. | `Java` `JSP` `PostgreSQL` `Tomcat` |
-| 🐳 | [**docker-wsl2-environment**](https://github.com/josuedacota/docker-wsl2-environment) | Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes. | `Docker` `PostgreSQL` `Node.js` `Nginx` |
-| 🔥 | [**laboratorio bajo estrés**](https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js) | Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos). | `Docker` `Next.js` `PostgreSQL` |
-| 🧠 | [**flp-2026-2-proyecto-txlang-uv**](https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv) | Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja. | `Racket` |
+| [**natural-center-botica-web**](https://github.com/josuedacota/natural-center-botica-web) | Diseñar una base de datos real y descontar inventario en **una sola transacción** para no vender lo que no hay. Proyecto en equipo de 5. | `Java` `JSP` `PostgreSQL` `Tomcat` |
+| [**docker-wsl2-environment**](https://github.com/josuedacota/docker-wsl2-environment) | Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes. | `Docker` `PostgreSQL` `Node.js` `Nginx` |
+| [**laboratorio bajo estrés**](https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js) | Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos). | `Docker` `Next.js` `PostgreSQL` |
+| [**flp-2026-2-proyecto-txlang-uv**](https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv) | Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja. | `Racket` |
 
 <br>
 
