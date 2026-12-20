@@ -82,12 +82,33 @@ SELECT categoria, herramientas FROM habilidades ORDER BY uso DESC;
 SELECT * FROM proyectos ORDER BY relevancia DESC LIMIT 4;
 ```
 
-| Proyecto | Lo que aprendí | Stack |
-|:-:|:--|:--|:--|
-| [**natural-center-botica-web**](https://github.com/josuedacota/natural-center-botica-web) | Diseñar una base de datos real y descontar inventario en **una sola transacción** para no vender lo que no hay. Proyecto en equipo de 5. | `Java` `JSP` `PostgreSQL` `Tomcat` |
-| [**docker-wsl2-environment**](https://github.com/josuedacota/docker-wsl2-environment) | Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes. | `Docker` `PostgreSQL` `Node.js` `Nginx` |
-| [**laboratorio bajo estrés**](https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js) | Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos). | `Docker` `Next.js` `PostgreSQL` |
-| [**flp-2026-2-proyecto-txlang-uv**](https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv) | Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja. | `Racket` |
+<table>
+  <tr>
+    <th align="left">Proyecto</th>
+    <th align="left">Lo que aprendí</th>
+    <th align="left">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/josuedacota/natural-center-botica-web"><b>natural-center-botica-web</b></a></td>
+    <td>Diseñar una base de datos real y descontar inventario en <b>una sola transacción</b> para no vender lo que no hay. Proyecto en equipo de 5.</td>
+    <td><code>Java</code> <code>JSP</code> <code>PostgreSQL</code> <code>Tomcat</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/josuedacota/docker-wsl2-environment"><b>docker-wsl2-environment</b></a></td>
+    <td>Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes.</td>
+    <td><code>Docker</code> <code>PostgreSQL</code> <code>Node.js</code> <code>Nginx</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js"><b>laboratorio bajo estrés</b></a></td>
+    <td>Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos).</td>
+    <td><code>Docker</code> <code>Next.js</code> <code>PostgreSQL</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv"><b>flp-2026-2-proyecto-txlang-uv</b></a></td>
+    <td>Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja.</td>
+    <td><code>Racket</code></td>
+  </tr>
+</table>
 
 <br>
 
