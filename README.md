@@ -1,45 +1,97 @@
+<div align="center">
+
+# Josué Cocoma
+
+**Estudiante de Ingeniería de Sistemas · Tecnólogo ADSI · Bases de datos**
+
+[![Portafolio](https://img.shields.io/badge/Portafolio-josuedacota.github.io-4fd1a5?style=for-the-badge&logo=githubpages&logoColor=white)](https://josuedacota.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-josue--cocoma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josue-cocoma)
+[![Correo](https://img.shields.io/badge/Correo-jdcocoma@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdcocoma@gmail.com)
+
+</div>
+
 ```sql
--- Hola 👋 Esta es mi presentación, en el idioma que más uso.
+-- Hola! Esta es mi presentación, en el idioma que más uso.
 SELECT nombre, rol, enfoque, ubicacion
 FROM   personas
 WHERE  usuario = 'josuedacota';
 ```
 
 | nombre | rol | enfoque | ubicacion |
-|---|---|---|---|
+|:--|:--|:--|:--|
 | Josué Cocoma | Estudiante de Ingeniería de Sistemas · Tecnólogo ADSI | Bases de datos (SQL · PostgreSQL) | Valle del Cauca, Colombia 🇨🇴 |
 
 <sub>(1 fila)</sub>
 
+<br>
 
-### 🗄️ Mi stack
+## Mi stack
 
 ```sql
 SELECT categoria, herramientas FROM habilidades ORDER BY uso DESC;
 ```
 
-| categoria | herramientas |
-|---|---|
-| **bases de datos** | SQL · PostgreSQL · diseño de BD · transacciones · migraciones · JDBC · pgAdmin |
-| **desarrollo** | Java · Servlets y JSP · Maven · Tomcat · HTML · CSS |
-| **contenedores y versiones** | Docker · Docker Compose · WSL2 · Git · GitHub |
-| **aprendiendo** | Linux · Python · Node.js · Racket |
+<table>
+  <tr>
+    <td><b>Bases de datos</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/pgAdmin-2F6792?style=flat-square&logo=postgresql&logoColor=white" alt="pgAdmin">
+      <img src="https://img.shields.io/badge/JDBC-5382A1?style=flat-square&logo=openjdk&logoColor=white" alt="JDBC">
+      <br><sub>diseño de BD · transacciones · migraciones</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Desarrollo</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Servlets_y_JSP-007396?style=flat-square&logo=jakartaee&logoColor=white" alt="Servlets y JSP">
+      <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
+      <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black" alt="Tomcat">
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Contenedores y versiones</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose">
+      <img src="https://img.shields.io/badge/WSL2-0078D6?style=flat-square&logo=linux&logoColor=white" alt="WSL2">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Aprendiendo</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+      <img src="https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+      <img src="https://img.shields.io/badge/Racket-555555?style=flat-square&logo=racket&logoColor=white" alt="Racket">
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
-### 📂 Proyectos
+## Proyectos
 
 ```sql
 SELECT * FROM proyectos ORDER BY relevancia DESC LIMIT 4;
 ```
 
-| proyecto | lo que aprendí | stack |
-|---|---|---|
-| 🌿 [**natural-center-botica-web**](https://github.com/josuedacota/natural-center-botica-web) | Diseñar una base de datos real y descontar inventario en **una sola transacción** para no vender lo que no hay. Proyecto en equipo de 5. | Java · JSP · PostgreSQL · Tomcat |
-| 🐳 [**docker-wsl2-environment**](https://github.com/josuedacota/docker-wsl2-environment) | Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes. | Docker · PostgreSQL · Node.js · Nginx |
-| 🔥 [**laboratorio bajo estrés**](https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js) | Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos). | Docker · Next.js · PostgreSQL |
-| 🧠 [**flp-2026-2-proyecto-txlang-uv**](https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv) | Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja. | Racket |
+| | Proyecto | Lo que aprendí | Stack |
+|:-:|:--|:--|:--|
+| 🌿 | [**natural-center-botica-web**](https://github.com/josuedacota/natural-center-botica-web) | Diseñar una base de datos real y descontar inventario en **una sola transacción** para no vender lo que no hay. Proyecto en equipo de 5. | `Java` `JSP` `PostgreSQL` `Tomcat` |
+| 🐳 | [**docker-wsl2-environment**](https://github.com/josuedacota/docker-wsl2-environment) | Orquestar 5 servicios y dejar PostgreSQL aislado en una red interna, con datos persistentes. | `Docker` `PostgreSQL` `Node.js` `Nginx` |
+| 🔥 | [**laboratorio bajo estrés**](https://github.com/josuedacota/laboratorio-de-microservicios-bajo-estr-s-con-Docker-y-Next.js) | Ver cómo se comporta Linux cuando el servidor y la base de datos están al límite (Sistemas Operativos). | `Docker` `Next.js` `PostgreSQL` |
+| 🧠 | [**flp-2026-2-proyecto-txlang-uv**](https://github.com/josuedacota/flp-2026-2-proyecto-txlang-uv) | Construir un intérprete con bloques transaccionales y chequeo de tipos, hecho en pareja. | `Racket` |
 
+<br>
+
+## Contacto
 
 ```sql
 INSERT INTO contactos (medio, enlace) VALUES
@@ -49,4 +101,6 @@ INSERT INTO contactos (medio, enlace) VALUES
 -- INSERT 0 3 ✅  ¿Hablamos?
 ```
 
-🌐 [Portafolio](https://josuedacota.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/josue-cocoma) · 📧 [jdcocoma@gmail.com](mailto:jdcocoma@gmail.com)
+<div align="center">
+<sub>Valle del Cauca, Colombia · UTC-5 · Español nativo · Inglés intermedio</sub>
+</div>
